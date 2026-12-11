@@ -5,6 +5,7 @@
 const assignmentForm = document.getElementById("assignment-form");
 const assignmentTitle = document.getElementById("assignment-title");
 const assignmentDue = document.getElementById("assignment-due");
+const assignmentPriority = document.getElementById("assignment-priority");
 const assignmentList = document.getElementById("assignment-list");
 const calendarList = document.getElementById("calendar-list");
 const notesText = document.getElementById("notes-text");

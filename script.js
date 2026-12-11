@@ -107,11 +107,12 @@ function displayAssignments() {
 assignmentForm.addEventListener("submit", function(event) {
   event.preventDefault();
 
-  const newAssignment = {
-    title: assignmentTitle.value.trim(),
+ const newAssignment = {
+    title: assignmentTitle.value,
     due: assignmentDue.value,
+    priority: assignmentPriority.value,
     completed: false
-  };
+};
 
   if (!newAssignment.title || !newAssignment.due) {
     return;
